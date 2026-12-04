@@ -2,6 +2,31 @@
 // Updated by publisher_v2.py on each publish
 const ARTICLES = [
   {
+    "slug": "how-to-build-resilience-before-a-crisis-hits",
+    "title": "How to Build Resilience Before a Crisis Hits: 5 Practical Checks",
+    "category": "Mental Wellness",
+    "cat_slug": "mental-wellness",
+    "date": "Dec 2026",
+    "read_time": "8",
+    "excerpt": "Learn how to build resilience before a crisis hits with 5 practical checks that support your mental strength before you actually need it most. Start today.",
+    "image": "images/how-to-build-resilience-before-a-crisis-hits.jpg",
+    "alt": "Man writing in notebook practicing proactive resilience building at home",
+    "pins": [
+      {
+        "title": "How to Build Resilience Before a Crisis Hits: 5 Practical Checks",
+        "description": "Most people only think about coping skills when things fall apart. Learning how to build resilience before a crisis hits means you have real support in place when you need it most. These 5 practical checks show you exactly where to start."
+      },
+      {
+        "title": "Stop Waiting for a Crisis to Start Building Mental Resilience",
+        "description": "Proactive resilience building is not about expecting disaster. It is about strengthening your habits and connections during calm periods so they are actually available when pressure peaks. Read the 5 checks that make a real difference."
+      },
+      {
+        "title": "Try This: A Simple Monthly Resilience Check for Your Mental Health",
+        "description": "Knowing how to build resilience before you actually need it starts with five honest questions about your habits, thinking, and relationships. This quick self check takes minutes and may change how prepared you feel for difficult times ahead."
+      }
+    ]
+  },
+  {
     "slug": "how-to-eat-for-sustained-energy-instead-of-quick-fixes",
     "title": "How to Eat for Sustained Energy Instead of Quick Fixes: 5 Practical Checks",
     "category": "Healthy Lifestyle",
