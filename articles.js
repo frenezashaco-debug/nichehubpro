@@ -2,6 +2,31 @@
 // Updated by publisher_v2.py on each publish
 const ARTICLES = [
   {
+    "slug": "how-to-design-daily-systems-that-run-without-motivation",
+    "title": "How to Design Daily Systems That Run Without Motivation: 5 Practical Checks",
+    "category": "Productivity",
+    "cat_slug": "productivity",
+    "date": "Dec 2026",
+    "read_time": "8",
+    "excerpt": "Learn how to design daily systems that run without motivation using 5 practical checks. Build routines that hold up even on your lowest energy days. Read on.",
+    "image": "images/how-to-design-daily-systems-that-run-without-motivation.jpg",
+    "alt": "man writing daily systems plan at kitchen table in morning light",
+    "pins": [
+      {
+        "title": "How to Design Daily Systems That Run Without Motivation",
+        "description": "Tired of relying on motivation that disappears by Wednesday? Learn how to design daily systems that run without motivation using 5 practical checks. Build routines that hold up on your lowest energy days. Save this to revisit when your routine needs a reset."
+      },
+      {
+        "title": "Stop Waiting to Feel Motivated: Build Systems That Work Instead",
+        "description": "Motivation fades. Daily systems do not have to. If your routine only works when you feel inspired, it is time to redesign it. These 5 checks show you how to build daily systems that work even without motivation. Pin this for the week you need it most."
+      },
+      {
+        "title": "Try This: One Small System Change That Beats Motivation Every Time",
+        "description": "You do not need more willpower. You need better defaults. Discover how to design daily systems that run without motivation by reducing decisions, stacking habits, and building a recovery plan. Try one check this week and see what shifts."
+      }
+    ]
+  },
+  {
     "slug": "how-to-build-resilience-before-a-crisis-hits",
     "title": "How to Build Resilience Before a Crisis Hits: 5 Practical Checks",
     "category": "Mental Wellness",
