@@ -2,6 +2,31 @@
 // Updated by publisher_v2.py on each publish
 const ARTICLES = [
   {
+    "slug": "how-to-build-a-lifestyle-that-supports-high-performance",
+    "title": "How to Build a Lifestyle That Supports High Performance: 5 Practical Checks",
+    "category": "Healthy Lifestyle",
+    "cat_slug": "healthy-lifestyle",
+    "date": "Dec 2026",
+    "read_time": "8",
+    "excerpt": "Build a lifestyle that supports high performance with 5 practical daily habit checks for energy, focus, sleep, and recovery. Real steps, no overhaul needed.",
+    "image": "images/how-to-build-a-lifestyle-that-supports-high-performance.jpg",
+    "alt": "Man building high performance lifestyle habits in morning kitchen",
+    "pins": [
+      {
+        "title": "How to Build a Lifestyle That Supports High Performance: 5 Checks",
+        "description": "Wondering how to build a lifestyle that supports high performance without burning out? These 5 practical daily checks cover sleep, movement, food, and recovery in a way that fits a real schedule. Read the full guide on NicheHubPro."
+      },
+      {
+        "title": "Stop Overhauling Everything: Try These High Performance Lifestyle Habits",
+        "description": "Most big lifestyle plans fail by Thursday. High performance lifestyle habits work best when they are small, honest, and consistent. See the 5 checks that actually hold up across a busy week."
+      },
+      {
+        "title": "Try This: What Daily Habits Support a Genuinely High Performance Lifestyle",
+        "description": "What daily habits support a genuinely high performance lifestyle? Spoiler: they are not glamorous. Sleep timing, a lunchtime walk, and regular meals do more than most productivity systems. Find the 5 checks that make a real difference."
+      }
+    ]
+  },
+  {
     "slug": "how-to-design-daily-systems-that-run-without-motivation",
     "title": "How to Design Daily Systems That Run Without Motivation: 5 Practical Checks",
     "category": "Productivity",
